@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --accent: #e8501f;
+  --ink: #1a1a1a;
+  --base: #fafaf8;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-script: "Caveat", "Comic Sans MS", cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-base text-ink font-body antialiased;
+}
+
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
+
+@layer components {
+  /* Consistent section shell */
+  .shell {
+    @apply mx-auto w-full max-w-shell px-5 sm:px-8 lg:px-10;
+  }
+
+  .pill-label {
+    @apply inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-accent;
+  }
+
+  /* Pill buttons */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all duration-300;
+  }
+  .btn-accent {
+    @apply btn bg-accent text-white hover:scale-[1.03] hover:bg-accent-dark hover:shadow-card;
+  }
+  .btn-outline {
+    @apply btn border-2 border-current text-ink hover:bg-ink hover:text-white;
+  }
+  .btn-outline-light {
+    @apply btn border-2 border-white/70 text-white hover:bg-white hover:text-ink;
+  }
+
+  .script-accent {
+    @apply font-script text-accent;
+  }
+}
+
+/* Marquee ticker pauses on hover */
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Subtle dot grid background pattern */
+.dot-grid {
+  background-image: radial-gradient(circle, rgba(26, 26, 26, 0.12) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

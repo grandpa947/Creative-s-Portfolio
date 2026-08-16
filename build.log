@@ -1,0 +1,48 @@
+  ▲ Next.js 14.2.35
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Skipping linting
+   Checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/24) ...
+   Generating static pages (6/24) 
+   Generating static pages (12/24) 
+   Generating static pages (18/24) 
+ ✓ Generating static pages (24/24)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                         Size     First Load JS
+┌ ○ /                                               3 kB            146 kB
+├ ○ /_not-found                                     138 B          87.4 kB
+├ ○ /blog                                           488 B           137 kB
+├ ● /blog/[slug]                                    488 B           137 kB
+├   ├ /blog/beginner-guide-profitable-ad-campaigns
+├   ├ /blog/top-10-seo-strategies-2025
+├   └ /blog/why-long-form-content-dominates-2025
+├ ○ /privacy-policy                                 181 B          96.1 kB
+├ ○ /projects                                       488 B           137 kB
+├ ● /projects/[slug]                                488 B           137 kB
+├   ├ /projects/novara-brand-social-campaign
+├   ├ /projects/mayven-scents-launch-branding
+├   ├ /projects/sassie-nails-retail-branding
+├   └ [+4 more paths]
+├ ○ /services                                       488 B           137 kB
+├ ● /services/[slug]                                200 B           143 kB
+├   ├ /services/website-design
+├   ├ /services/web-development
+├   ├ /services/ui-ux-design
+├   └ /services/graphic-design
+├ ○ /sitemap.xml                                    0 B                0 B
+└ ƒ /thank-you                                      181 B          96.1 kB
++ First Load JS shared by all                       87.3 kB
+  ├ chunks/117-ea738a636dc559b9.js                  31.7 kB
+  ├ chunks/fd9d1056-1f1f859026f5f0fa.js             53.6 kB
+  └ other shared chunks (total)                     1.89 kB
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses getStaticProps)
+ƒ  (Dynamic)  server-rendered on demand
+

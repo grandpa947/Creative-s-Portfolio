@@ -1,0 +1,9 @@
+# robots.txt — Designed by Touch
+# Allow crawling of the site (except the thank-you confirmation page)
+# and point crawlers to the generated sitemap.
+
+User-agent: *
+Allow: /
+Disallow: /thank-you
+
+Sitemap: https://designedbytouch.example.com/sitemap.xml
